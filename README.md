@@ -40,6 +40,6 @@ php artisan tinker
 - `tb_rayon`: `id`, `rayon`, `ps`, `no_ps`, `jumlah_murid_rayon`
 - `tb_rombel`: `id`, `rombel`, `jumlah_murid_rombel`
 
-Model Eloquent yang tersedia: `App\Models\Rayon` dan `App\Models\Rombel`.
+Setelah masuk, gunakan menu **Rayon** dan **Rombel** untuk melihat, menambah, mengubah, dan menghapus data. Model Eloquent yang tersedia: `App\Models\Rayon` dan `App\Models\Rombel`.
 
 Jalankan pengujian dengan `php artisan test`.

@@ -11,20 +11,24 @@
 
     <div class="row g-3">
         <div class="col-md-6">
-            <div class="card h-100 border-0 shadow-sm">
+            <a class="card h-100 border-0 shadow-sm text-decoration-none text-reset" href="{{ route('rayon.index') }}">
                 <div class="card-body">
                     <h2 class="h5">Data Rayon</h2>
-                    <p class="text-secondary mb-0">Tabel <code>tb_rayon</code> siap digunakan.</p>
+                    <p class="text-secondary mb-2">Kelola rayon, PS, nomor PS, dan jumlah murid.</p>
+                    <span class="fs-4 fw-semibold">{{ $jumlahRayon }}</span>
+                    <span class="text-secondary">data rayon</span>
                 </div>
-            </div>
+            </a>
         </div>
         <div class="col-md-6">
-            <div class="card h-100 border-0 shadow-sm">
+            <a class="card h-100 border-0 shadow-sm text-decoration-none text-reset" href="{{ route('rombel.index') }}">
                 <div class="card-body">
                     <h2 class="h5">Data Rombel</h2>
-                    <p class="text-secondary mb-0">Tabel <code>tb_rombel</code> siap digunakan.</p>
+                    <p class="text-secondary mb-2">Kelola rombel dan jumlah murid.</p>
+                    <span class="fs-4 fw-semibold">{{ $jumlahRombel }}</span>
+                    <span class="text-secondary">data rombel</span>
                 </div>
-            </div>
+            </a>
         </div>
     </div>
 @endsection
