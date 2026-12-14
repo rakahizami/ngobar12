@@ -1,0 +1,26 @@
+:root {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.login-page {
+    background:
+        radial-gradient(circle at 15% 15%, rgba(13, 110, 253, 0.12), transparent 30rem),
+        #f4f7fb;
+}
+
+.login-card {
+    max-width: 440px;
+    border-radius: 1rem;
+}
+
+.login-mark {
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border-radius: 0.9rem;
+    background: #0d6efd;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
